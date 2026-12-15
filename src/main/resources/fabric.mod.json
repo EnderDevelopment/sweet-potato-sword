@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "sweetpotatosword",
+  "version": "1.0.0",
+  "name": "Sweet Potato Sword",
+  "description": "Adds a sweet potato-themed sword.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.enderdevelopment.sweetpotatosword.SweetPotatoSwordMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

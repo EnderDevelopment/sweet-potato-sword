@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "sweetpotatosword:item/sweet_potato_sword"
+  }
+}
